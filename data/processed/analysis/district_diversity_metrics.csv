@@ -1,0 +1,34 @@
+district,named_castes,effective_castes,simpson_diversity,shannon_evenness,gini_within_district,top1_pct,top3_pct,top5_pct,concentration_class
+Adilabad,231,15.618,0.936,0.626,0.893,18.602,35.332,44.87,Concentrated
+Bhadradri Kothagudem,240,10.253,0.902,0.568,0.913,24.845,44.566,55.751,Concentrated
+GHMC,242,16.732,0.94,0.687,0.83,20.178,31.795,39.468,Concentrated
+Hanumakonda,241,15.334,0.935,0.616,0.896,17.744,33.081,46.672,Concentrated
+Jagitial,235,19.179,0.948,0.621,0.901,10.373,28.238,40.374,Diffuse
+Jangaon,237,12.491,0.92,0.558,0.925,17.869,39.185,55.817,Concentrated
+Jayashanker Bhupalapally,219,18.077,0.945,0.622,0.899,12.777,30.131,43.683,Diffuse
+Jogulamba Gadwal,214,10.147,0.901,0.541,0.929,18.876,48.534,61.152,Concentrated
+Kamareddy,241,18.21,0.945,0.623,0.899,12.979,30.455,43.946,Diffuse
+Karimnagar,242,17.466,0.943,0.611,0.903,13.52,28.529,42.153,Moderate
+Khammam,241,15.305,0.935,0.585,0.917,14.255,34.085,47.642,Moderate
+Kumarambheem Asifabad,228,16.488,0.939,0.605,0.908,14.098,32.91,46.057,Moderate
+Mahabubabad,236,6.964,0.856,0.509,0.934,33.833,50.847,62.656,Concentrated
+Mahabubnagar,236,13.0,0.923,0.572,0.917,14.397,37.544,58.183,Moderate
+Mancherial,237,19.612,0.949,0.628,0.898,10.377,29.43,41.288,Diffuse
+Medak,235,10.048,0.9,0.55,0.924,25.127,44.746,55.898,Concentrated
+Medchal Malkajgiri,242,25.064,0.96,0.684,0.854,9.578,24.362,34.464,Diffuse
+Mulugu,213,11.994,0.917,0.585,0.91,23.097,37.223,48.91,Concentrated
+Nagarkurnool,232,13.506,0.926,0.568,0.924,14.782,37.028,54.473,Moderate
+Nalgonda,242,12.826,0.922,0.559,0.924,13.689,40.328,56.078,Moderate
+Narayanpet,229,9.853,0.899,0.551,0.923,24.352,45.467,56.865,Concentrated
+Nirmal,240,20.713,0.952,0.643,0.886,10.208,26.955,40.081,Diffuse
+Nizamabad,241,17.759,0.944,0.635,0.888,15.53,30.23,42.812,Moderate
+Peddapalli,240,16.017,0.938,0.6,0.909,13.149,32.243,47.973,Diffuse
+Rajanna Sircilla,239,15.733,0.936,0.594,0.911,12.465,33.219,46.914,Diffuse
+Rangareddy,242,18.414,0.946,0.636,0.882,12.239,28.78,43.673,Diffuse
+Sangareddy,242,17.239,0.942,0.632,0.886,11.712,34.176,46.684,Diffuse
+Siddipet,239,12.81,0.922,0.575,0.915,18.62,39.944,52.249,Concentrated
+Suryapet,238,12.971,0.923,0.552,0.93,14.566,38.114,55.646,Moderate
+Vikarabad,236,11.546,0.913,0.554,0.923,16.627,43.324,58.978,Moderate
+Wanaparthy,233,11.643,0.914,0.547,0.928,15.223,41.695,60.832,Moderate
+Warangal,241,15.973,0.937,0.608,0.902,13.278,33.993,46.987,Diffuse
+Yadadri,238,13.67,0.927,0.563,0.925,14.346,35.602,53.265,Moderate

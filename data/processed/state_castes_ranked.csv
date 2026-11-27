@@ -1,0 +1,246 @@
+level,district,category,bc_group,social_group,serial,caste_name,households,population,pct_of_state
+state,TELANGANA (State),SC,,SC,31,Madiga,1137290,3657551,10.29
+state,TELANGANA (State),BC,BC-E,BC-E,132,Shaik/ Sheikh,782119,2795727,7.86
+state,TELANGANA (State),BC,BC-D,BC (A-D),97,"Mudiraj, Mutrasi, Tenugollu",817175,2639027,7.42
+state,TELANGANA (State),ST,,ST,28,"Sugalis, Lambadis, Banjara",710407,2404056,6.76
+state,TELANGANA (State),BC,BC-D,BC (A-D),106,Yadava (Golla),639479,2018725,5.68
+state,TELANGANA (State),OC,,OC (other),15,Reddy,585636,1710244,4.81
+state,TELANGANA (State),BC,BC-B,BC (A-D),60,"Goud [Ediga, Gouda (Gamalla), Kalalee, Gounda, and Srisayana (Segidi)",529601,1630187,4.59
+state,TELANGANA (State),SC,,SC,34,"Mala, Mala Ayawaru",475127,1471514,4.14
+state,TELANGANA (State),BC,BC-D,BC (A-D),98,Munnurukapu,460232,1375018,3.87
+state,TELANGANA (State),OC,,OC (other),999,No Caste,462024,1206918,3.39
+state,TELANGANA (State),BC,BC-B,BC (A-D),72,"Padmasali (Sali, Salivan, Pattusali, Senapathulu, Thogata Sali)",389077,1182252,3.33
+state,TELANGANA (State),BC,BC-A,BC (A-D),4,"Rajaka (Chakali, Vannar)",321936,995972,2.8
+state,TELANGANA (State),BC,BC-B,BC (A-D),67,Kuruba or Kuruma,241191,795822,2.24
+state,TELANGANA (State),BC,BC-A,BC (A-D),31,"Odde (Oddilu, Vaddi, Vaddelu), Vaddera, Vaddabhovi, Vadiyaraj, Waddera",198370,643571,1.81
+state,TELANGANA (State),OC,,OC - Muslims (other than BC-E),13,Muslims (other than BC-E),173044,622346,1.75
+state,TELANGANA (State),BC,BC-A,BC (A-D),1,"Agnikulakshatriya, Palli, Vadabalija, Bestha, Jalari, Gangavar, Gangaputra, Goondla, Vanyakulakshatriya (Vannekapu, Vannereddi, Pallikapu, Pallireddi) Neyyala, Pattapu",172907,527119,1.48
+state,TELANGANA (State),OC,,OC (other),9,Komati / Vaishya / Gupta / Shetti,160630,508813,1.43
+state,TELANGANA (State),BC,BC-A,BC (A-D),13,"Nayi-Brahmin/Nayee-Brahmin (Mangali), Mangala and Bhajantri",135020,433785,1.22
+state,TELANGANA (State),BC,BC-B,BC (A-D),64,"Kummara or Kulala, Salivahana",136801,431363,1.21
+state,TELANGANA (State),ST,,ST,18,"Koya, Doli Koya, Gutta Koya, Kammara Koya, Musara Koya, Oddi Koya, Pattidi Koya, Rajah, Rasha Koya, Lingadhari Koya (ordinary), Kottu Koya, Bhine Koya, Rajkoya",138847,428142,1.2
+state,TELANGANA (State),BC,BC-B,BC (A-D),78,Vadrangi / Vadla,132985,407927,1.15
+state,TELANGANA (State),ST,,ST,6,"Gond, Naikpod, Rajgond, Koitur",115189,381895,1.07
+state,TELANGANA (State),OC,,OC (other),6,Kamma / Chowdary,132660,367715,1.03
+state,TELANGANA (State),BC,BC-A,BC (A-D),20,"Valmiki Boya (Boya, Bedar, Kirataka, Nishadi, Yellapi /Yellapu, Pedda Boya), Talayari, Chunduvallu",100388,359230,1.01
+state,TELANGANA (State),OC,,OC (other),2,Brahmins,109825,335806,0.94
+state,TELANGANA (State),BC,BC-B,BC (A-D),61,"Dudekula, Laddaf, Pinjari or Noorbash",84584,269699,0.76
+state,TELANGANA (State),BC,BC-B,BC (A-D),75,Goldsmith,77486,248965,0.7
+state,TELANGANA (State),OC,,OC (other),7,Kapu / Naidu,81448,242321,0.68
+state,TELANGANA (State),BC,BC-B,BC (A-D),70,"Perika (Perika Balija, Puragiri kshatriya)",79779,230851,0.65
+state,TELANGANA (State),SC,,SC,9,Beda (Budga) Jangam,53451,190120,0.53
+state,TELANGANA (State),ST,,ST,31,"Yerukulas, Koracha, Dabba Yerukula, Kunchapuri Yerukula, Uppu Yerukula",57800,184721,0.52
+state,TELANGANA (State),OC,,OC (other),0,Others,53504,174002,0.49
+state,TELANGANA (State),BC,BC-D,BC (A-D),115,Veerashaiva Lingayat / Lingabalija,53876,173192,0.49
+state,TELANGANA (State),SC,,SC,40,"Mala Sale, Netkani",55692,170254,0.48
+state,TELANGANA (State),BC,BC-B,BC (A-D),76,Blacksmith,53346,165726,0.47
+state,TELANGANA (State),OC,,OC (other),18,Velama,50978,143523,0.4
+state,TELANGANA (State),BC,BC-E,BC-E,123,"Dhobi Muslim/ Muslim Dhobi/ Dhobi Musalman, Turka Chakla or Turka Sakala, Turaka Chakali, Tulukka Vannan, Tsakalas, Sakalas or Chakalas, Muslim Rajakas",35817,126438,0.36
+state,TELANGANA (State),BC,BC-D,BC (A-D),104,Uppara or Sagara,37301,124148,0.35
+state,TELANGANA (State),BC,BC-D,BC (A-D),107,"Are, Arevallu and Arollu",36368,110693,0.31
+state,TELANGANA (State),BC,BC-D,BC (A-D),88,Chippolu (Mera),34017,104979,0.3
+state,TELANGANA (State),BC,BC-D,BC (A-D),86,"Arekatika, Katika, AreSuryavamshi",30397,103572,0.29
+state,TELANGANA (State),BC,BC-E,BC-E,131,"Qureshi, Kureshi/ Khureshi, Khasab, Marati Khasab, Muslim Katika, Khatik Muslim",27317,100619,0.28
+state,TELANGANA (State),BC,BC-A,BC (A-D),7,Gangiredlavaru,30424,92430,0.26
+state,TELANGANA (State),BC,BC-B,BC (A-D),82,"Are Marathi, Maratha (NonBrahmins), Arakalies and Surabhi Natakalavallu",27477,87540,0.25
+state,TELANGANA (State),BC,BC-D,BC (A-D),96,"Mali (Bare, Barai, Marar and Tamboli)",25185,83854,0.24
+state,TELANGANA (State),ST,,ST,12,"Kolam, Kolawar",25130,83832,0.24
+state,TELANGANA (State),BC,BC-A,BC (A-D),11,Medari or Mahendra,25095,77645,0.22
+state,TELANGANA (State),BC,BC-C,BC (A-D),85,Scheduled Castes converts to Christianity and their progeny,21909,70664,0.2
+state,TELANGANA (State),BC,BC-D,BC (A-D),105,Vanjara (Vanjari),19597,62023,0.17
+state,TELANGANA (State),OC,,OC (other),10,Kshathriya / Raju,20157,60471,0.17
+state,TELANGANA (State),SC,,SC,33,Mahar,17742,58822,0.17
+state,TELANGANA (State),BC,BC-B,BC (A-D),58,"Aryakshatriya, Chittari, Giniyar, Chitrakara, Nakhas",17905,56875,0.16
+state,TELANGANA (State),BC,BC-A,BC (A-D),8,Jangam (whose traditional occupation is begging),17667,55112,0.16
+state,TELANGANA (State),BC,BC-B,BC (A-D),62,"Gandla, Telikula, Devathilakula",17572,53866,0.15
+state,TELANGANA (State),SC,,SC,30,"Madasi Kuruva, Madari Kuruva",14764,53367,0.15
+state,TELANGANA (State),OC,,OC (other),1,Ayyangars / Iyer,19018,52724,0.15
+state,TELANGANA (State),OC,,OC (other),5,Jains,16598,51623,0.15
+state,TELANGANA (State),BC,BC-A,BC (A-D),14,Vamsha Raj / Pitchiguntla,15265,50021,0.14
+state,TELANGANA (State),OC,,OC (other),12,Marwadies,13159,49040,0.14
+state,TELANGANA (State),SC,,SC,35,Mala Dasari,14946,47690,0.13
+state,TELANGANA (State),BC,BC-A,BC (A-D),33,Mehtar (Muslim),13761,47134,0.13
+state,TELANGANA (State),BC,BC-E,BC-E,134,"Turaka Kasha, Kakkukotte Zinka Saibulu, Chakkitakanevale, Terugadu Gontalavaru, Thirugatigantla, Rollaku Kakku Kottevaru, Pattar Phodulu, Chakketakare, Thuraka Kasha.",13713,46428,0.13
+state,TELANGANA (State),BC,BC-E,BC-E,124,"Faqir, Fhakir Budbudki, Ghanti Fhakir, Ghanta Fhakirlu, Turaka Budbudki, Darvesh, Fakeer",13236,46418,0.13
+state,TELANGANA (State),BC,BC-D,BC (A-D),95,Mathura,11744,43998,0.12
+state,TELANGANA (State),SC,,SC,2,Adi Dravida,16065,42699,0.12
+state,TELANGANA (State),BC,BC-A,BC (A-D),6,Dommara,14791,41836,0.12
+state,TELANGANA (State),BC,BC-D,BC (A-D),116,Kurmi,13062,41346,0.12
+state,TELANGANA (State),BC,BC-A,BC (A-D),43,Poosala,13475,40710,0.11
+state,TELANGANA (State),BC,BC-A,BC (A-D),2,"Balasanthu, Bahurupi",14245,40156,0.11
+state,TELANGANA (State),SC,,SC,1,Adi Andhra,15056,38499,0.11
+state,TELANGANA (State),BC,BC-A,BC (A-D),9,Jogi,12628,37940,0.11
+state,TELANGANA (State),ST,,ST,1,"Andh, Sadhu Andh",11994,37900,0.11
+state,TELANGANA (State),SC,,SC,32,"Madiga Dasu, Mashteen",11957,36949,0.1
+state,TELANGANA (State),BC,BC-A,BC (A-D),15,Pamula,12615,35833,0.1
+state,TELANGANA (State),ST,,ST,4,Chenchu,11767,35683,0.1
+state,TELANGANA (State),BC,BC-D,BC (A-D),114,Lakkamarikapu,12165,34784,0.1
+state,TELANGANA (State),OC,,OC (other),4,Christian (other than BC-C),11607,34096,0.1
+state,TELANGANA (State),SC,,SC,4,Aray Mala,11903,33686,0.09
+state,TELANGANA (State),BC,BC-A,BC (A-D),3,Budabukkala,11106,32740,0.09
+state,TELANGANA (State),BC,BC-A,BC (A-D),5,"Dasari (formerly engaged in Bikshatana i.e., Beggary)",11089,32196,0.09
+state,TELANGANA (State),SC,,SC,11,"Byagara, Byagari",9689,31805,0.09
+state,TELANGANA (State),BC,BC-D,BC (A-D),102,Satani (Chattadasrivaishnava),10218,31454,0.09
+state,TELANGANA (State),BC,BC-B,BC (A-D),81,Bondili,9504,31079,0.09
+state,TELANGANA (State),BC,BC-B,BC (A-D),59,Devanga,9727,30116,0.08
+state,TELANGANA (State),SC,,SC,10,Bindla,9053,28757,0.08
+state,TELANGANA (State),BC,BC-A,BC (A-D),32,Mandula,8897,28568,0.08
+state,TELANGANA (State),BC,BC-B,BC (A-D),69,Patkar (Khatri),8205,28356,0.08
+state,TELANGANA (State),ST,,ST,23,Pardhan,8343,27165,0.08
+state,TELANGANA (State),BC,BC-D,BC (A-D),100,Rangarez or Bhavasara Kshatriya,7960,26086,0.07
+state,TELANGANA (State),BC,BC-A,BC (A-D),40,Kasikapadi / Kasikapudi,8412,25828,0.07
+state,TELANGANA (State),SC,,SC,24,Gosangi,8078,25217,0.07
+state,TELANGANA (State),SC,,SC,14,"Chamar, Mochi, Muchi, ChamarRavidas, Chamar- Rohidas",7389,24560,0.07
+state,TELANGANA (State),SC,,SC,6,Arwa Mala,8257,24364,0.07
+state,TELANGANA (State),BC,BC-A,BC (A-D),34,Kunapuli,7721,23378,0.07
+state,TELANGANA (State),BC,BC-D,BC (A-D),119,KullaKadagi/ KulleKadigi/,7366,23137,0.07
+state,TELANGANA (State),BC,BC-A,BC (A-D),50,Gouda Jetti,7990,23018,0.06
+state,TELANGANA (State),BC,BC-A,BC (A-D),23,Kepmare or Reddika,7408,21835,0.06
+state,TELANGANA (State),BC,BC-B,BC (A-D),74,"Thogata, Thogati or Thogataveerakshatriya",7083,21474,0.06
+state,TELANGANA (State),BC,BC-D,BC (A-D),87,Bhatraju,7075,21423,0.06
+state,TELANGANA (State),BC,BC-E,BC-E,126,"Gosangi Muslim, Phakeer Sayebulu",6227,21337,0.06
+state,TELANGANA (State),BC,BC-A,BC (A-D),18,"Peddammavandlu, Devaravandlu, Yellammavandlu, Mutyalammavandlu, Dammali / Dammala / Dammula / Damala",6622,20447,0.06
+state,TELANGANA (State),BC,BC-A,BC (A-D),10,Katipapala,6906,19991,0.06
+state,TELANGANA (State),SC,,SC,28,Jambuvulu,5801,19526,0.05
+state,TELANGANA (State),SC,,SC,42,Mang,5236,18830,0.05
+state,TELANGANA (State),SC,,SC,26,Holeya Dasari,5310,18717,0.05
+state,TELANGANA (State),SC,,SC,36,Mala Dasu,5826,18076,0.05
+state,TELANGANA (State),BC,BC-A,BC (A-D),19,"Veeramushti (Nettikotala), Veerabhadreeya",5772,18038,0.05
+state,TELANGANA (State),BC,BC-D,BC (A-D),89,Hatkar,5332,17977,0.05
+state,TELANGANA (State),BC,BC-B,BC (A-D),63,Jandra,4983,17245,0.05
+state,TELANGANA (State),BC,BC-E,BC-E,133,"Siddi, Yaba, Habshi, Jasi",4603,16672,0.05
+state,TELANGANA (State),ST,,ST,22,Nayaks (in the Agency tracts),5065,16510,0.05
+state,TELANGANA (State),BC,BC-A,BC (A-D),12,"Mondivaru, Mondibanda, Banda",5083,16355,0.05
+state,TELANGANA (State),SC,,SC,7,Bariki,5470,16016,0.05
+state,TELANGANA (State),BC,BC-E,BC-E,122,"Attar Saibulu, Attarollu",4476,15419,0.04
+state,TELANGANA (State),BC,BC-B,BC (A-D),80,Lodh/ Lodhi/ Lodha,4743,15238,0.04
+state,TELANGANA (State),ST,,ST,3,Bhil,5193,15164,0.04
+state,TELANGANA (State),BC,BC-E,BC-E,130,"Pakeerla, Borewale, Deera Phakirlu, Bonthala",4320,14697,0.04
+state,TELANGANA (State),BC,BC-E,BC-E,125,"Garadi Muslim, Garadi Saibulu, Pamulavallu, Kani-Kattuvallu, Garadollu, Garadiga",4220,14204,0.04
+state,TELANGANA (State),BC,BC-B,BC (A-D),71,Nessi or Kurni,4032,13804,0.04
+state,TELANGANA (State),BC,BC-B,BC (A-D),77,Brassmith,4361,13464,0.04
+state,TELANGANA (State),OC,,OC (other),8,Karanam,4716,13106,0.04
+state,TELANGANA (State),SC,,SC,38,Malajangam,4226,13007,0.04
+state,TELANGANA (State),ST,,ST,32,"Nakkala, Kurvikaran.",3916,12519,0.04
+state,TELANGANA (State),SC,,SC,44,Manne,4029,11874,0.03
+state,TELANGANA (State),SC,,SC,20,"Dom, Dombara, Paidi, Pano",3952,11550,0.03
+state,TELANGANA (State),BC,BC-D,BC (A-D),103,Tammali (Non-Brahmins) (Shudra caste),3465,11140,0.03
+state,TELANGANA (State),BC,BC-D,BC (A-D),94,"Krishnabalija (Dasari, Bukka)",3511,10708,0.03
+state,TELANGANA (State),SC,,SC,3,Anamuk,4436,10536,0.03
+state,TELANGANA (State),BC,BC-A,BC (A-D),42,Sikligar/ Saikalgar,2697,9996,0.03
+state,TELANGANA (State),BC,BC-E,BC-E,128,"Hajam, Nai, Nai Muslim, Navid",2800,9783,0.03
+state,TELANGANA (State),ST,,ST,7,Goudu (in the Agency tracts),3300,9769,0.03
+state,TELANGANA (State),BC,BC-B,BC (A-D),68,Neelakanthi,3223,9722,0.03
+state,TELANGANA (State),BC,BC-A,BC (A-D),30,Joshinandiwalas,2877,9445,0.03
+state,TELANGANA (State),BC,BC-A,BC (A-D),16,Pardhi (Nirshikari),3065,9303,0.03
+state,TELANGANA (State),OC,,OC (other),16,Sikhs,2887,9142,0.03
+state,TELANGANA (State),SC,,SC,47,Mehtar,2530,8927,0.03
+state,TELANGANA (State),OC,,OC (other),3,Buddhists,3111,8874,0.02
+state,TELANGANA (State),OC,,OC (other),11,Lingayat,2815,8577,0.02
+state,TELANGANA (State),BC,BC-A,BC (A-D),38,Bukka Ayyavars,2980,8547,0.02
+state,TELANGANA (State),SC,,SC,57,"Sindhollu, Chindollu",2670,8434,0.02
+state,TELANGANA (State),OC,,OC (other),14,Patnayaks,3009,8420,0.02
+state,TELANGANA (State),BC,BC-B,BC (A-D),73,Swakulasali,2688,8345,0.02
+state,TELANGANA (State),SC,,SC,15,Chambhar,2880,7990,0.02
+state,TELANGANA (State),ST,,ST,13,"Konda Dhoras, Kubi",2485,7735,0.02
+state,TELANGANA (State),SC,,SC,13,Chalavadi,2654,7722,0.02
+state,TELANGANA (State),ST,,ST,30,"Yenadis, Chella Yenadi, Kappala Yenadi, Manchi Yenadi, Reddi Yenadi",2526,7642,0.02
+state,TELANGANA (State),BC,BC-A,BC (A-D),37,"Rajannala, Rajannalu",2439,7549,0.02
+state,TELANGANA (State),SC,,SC,48,Mitha Ayyalvar,2411,7486,0.02
+state,TELANGANA (State),ST,,ST,29,Thoti,2379,7407,0.02
+state,TELANGANA (State),SC,,SC,5,Arundhatiya,2860,7237,0.02
+state,TELANGANA (State),BC,BC-A,BC (A-D),47,Bail Kammara/ Ghisadi/ Gadiya Lohar,2165,7217,0.02
+state,TELANGANA (State),BC,BC-B,BC (A-D),83,Neeli,2115,7156,0.02
+state,TELANGANA (State),BC,BC-D,BC (A-D),93,"Surya Balija (Kalavanthula), Ganika",2216,6843,0.02
+state,TELANGANA (State),SC,,SC,37,Mala Hannai,2216,6803,0.02
+state,TELANGANA (State),BC,BC-A,BC (A-D),28,Chopemari,2076,6365,0.02
+state,TELANGANA (State),ST,,ST,2,Bagata,2426,6080,0.02
+state,TELANGANA (State),SC,,SC,29,"Kolupulvandlu, Pambada, Pambanda, Pambala",1952,5760,0.02
+state,TELANGANA (State),SC,,SC,39,Mala Masti,1855,5742,0.02
+state,TELANGANA (State),BC,BC-A,BC (A-D),39,Gotrala,1968,5739,0.02
+state,TELANGANA (State),OC,,OC (other),17,Varma,1994,5628,0.02
+state,TELANGANA (State),BC,BC-A,BC (A-D),17,Pambala,1971,5608,0.02
+state,TELANGANA (State),BC,BC-D,BC (A-D),99,Passi,1835,5587,0.02
+state,TELANGANA (State),ST,,ST,10,Kammara,1823,5567,0.02
+state,TELANGANA (State),SC,,SC,18,Dandasi,1889,5547,0.02
+state,TELANGANA (State),BC,BC-D,BC (A-D),120,Sarollu/ Soma Vamsha Kshatriya,1597,5288,0.01
+state,TELANGANA (State),ST,,ST,27,"Savaras, Kapu Savaras, Maliya Savaras, Khutto Savaras",1693,5193,0.01
+state,TELANGANA (State),ST,,ST,5,"Gadabas, Bodo Gadaba, Gutob Gadaba, Kallayi Gadaba, Parangi Gadaba, Kathera Gadaba, Kapu Gadaba",1877,5084,0.01
+state,TELANGANA (State),ST,,ST,20,Manna Dhora,1590,5080,0.01
+state,TELANGANA (State),SC,,SC,17,"Dakkal, Dokkalwar",1632,5058,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),35,Patra,1584,5037,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),54,Sonnayila/ Sannayila/ Sannayollu,1662,4959,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),113,Sistakaranam,1415,4587,0.01
+state,TELANGANA (State),BC,BC-E,BC-E,121,"Achchukattalavandlu, Singali, Singamvallu, Achchupanivallu, Achchukattuvaru, Achukatlavandlu",1342,4539,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),117,Aheer/ AheerYadav,1321,4539,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),92,Kachi,1465,4503,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),90,Jingar,1578,4479,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),36,"Pala-Ekari, Ekila, Vyakula, Ekiri, Nayanivaru, Palegaru, Tolagari, Kavali",1458,4346,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),53,Odd/ Od/ Oad,1303,4049,0.01
+state,TELANGANA (State),BC,BC-B,BC (A-D),79,Kasi / Silpis,1353,4001,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),112,Varala,1284,3939,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),118,Govili/ Govlii/ Gouli/ Gavli,1177,3903,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),21,Gudala,1294,3747,0.01
+state,TELANGANA (State),BC,BC-B,BC (A-D),66,Karnabhakthulu,1225,3616,0.01
+state,TELANGANA (State),SC,,SC,19,Dhor,1056,3474,0.01
+state,TELANGANA (State),SC,,SC,50,"Paky, Moti, Thoti",1286,3412,0.01
+state,TELANGANA (State),SC,,SC,53,Relli,1008,3289,0.01
+state,TELANGANA (State),BC,BC-B,BC (A-D),65,"Karikalabhakthulu, Kaikolan or Kaikala (Sengundam or Sengunther)",1143,3215,0.01
+state,TELANGANA (State),SC,,SC,45,Mashti,982,3182,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),55,Sri Kshatriya Ramajogi/ Ramajogi/ Ramajogula,1034,3133,0.01
+state,TELANGANA (State),SC,,SC,8,Bavuri,1087,3074,0.01
+state,TELANGANA (State),ST,,ST,15,Kondareddis,1075,2946,0.01
+state,TELANGANA (State),SC,,SC,12,Chachati,1000,2891,0.01
+state,TELANGANA (State),ST,,ST,9,Jatapus,951,2788,0.01
+state,TELANGANA (State),SC,,SC,54,Samagara,871,2758,0.01
+state,TELANGANA (State),BC,BC-E,BC-E,129,"Labbi, Labbai, Labbon, Labba",736,2681,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),91,Koshti,861,2636,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),110,"Aghamudian, Aghamudiar, Agamudivellalar and Agamudimudaliar (including Thuluva Vellalas)",786,2515,0.01
+state,TELANGANA (State),ST,,ST,17,"Kotia, Bentho Oriya, Bartika, Dulia, Holya, Sanrona, Sidhopaiko",849,2497,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),48,Enooti/ Yenetivallu,859,2471,0.01
+state,TELANGANA (State),BC,BC-B,BC (A-D),84,Budubunjala/Bhunjwa /Bhadbhunja,826,2468,0.01
+state,TELANGANA (State),BC,BC-E,BC-E,127,"Guddi Eluguvallu, Elugu Bantuvallu, Musalman Keelu Gurralavallu",802,2416,0.01
+state,TELANGANA (State),ST,,ST,16,"Kondhs, Kodi, Kodhu, Desaya Kondhs, Dongria Kondhs, Kuttiya Kondhs, Tikiria Kondhs, Yenity Kondhs, Kuvinga",778,2358,0.01
+state,TELANGANA (State),SC,,SC,43,Mang Garodi,657,2295,0.01
+state,TELANGANA (State),ST,,ST,11,Kattunayakan,767,2232,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),108,Ayyaraka,749,2215,0.01
+state,TELANGANA (State),ST,,ST,8,Hill Reddis,839,2179,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),46,Bagothula/ Bhagavathula,727,2102,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),26,Pariki Muggula,716,2100,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),41,Siddula,720,2099,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),57,Tholubommalatavaru/ Boppala,656,2044,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),24,Mondepatta,699,2014,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),51,Kakipadagala,695,2001,0.01
+state,TELANGANA (State),SC,,SC,27,Jaggali,604,1989,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),22,Kanjara – Bhatta,742,1967,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),109,Nagaralu,640,1954,0.01
+state,TELANGANA (State),SC,,SC,41,Mala Sanyasi,633,1901,0.01
+state,TELANGANA (State),BC,BC-D,BC (A-D),101,Sadhuchetty,626,1858,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),27,Yata,703,1854,0.01
+state,TELANGANA (State),BC,BC-A,BC (A-D),44,Orphans and destitute children who have lost their parents before reaching the age of ten and are destitute; and who have nobody else to take care of them either by law or custom; and also who are admitted into any of the schools or orphanages run by the Government or recognised by the Government.,735,1828,0.01
+state,TELANGANA (State),SC,,SC,22,"Ghasi, Haddi, Relli, Chanchandi",547,1709,0.0
+state,TELANGANA (State),BC,BC-A,BC (A-D),56,Theracheerala/ Telsoori/ Baikani,651,1686,0.0
+state,TELANGANA (State),BC,BC-A,BC (A-D),29,Kaikadi,594,1658,0.0
+state,TELANGANA (State),SC,,SC,59,Valluvan,585,1603,0.0
+state,TELANGANA (State),BC,BC-A,BC (A-D),45,Addapuvaru,590,1566,0.0
+state,TELANGANA (State),BC,BC-A,BC (A-D),25,Nokkar,595,1558,0.0
+state,TELANGANA (State),SC,,SC,21,"Ellamalawar, Yellammalawandlu",532,1520,0.0
+state,TELANGANA (State),BC,BC-A,BC (A-D),52,Patamvaru/ Masaiahlu,525,1444,0.0
+state,TELANGANA (State),BC,BC-D,BC (A-D),111,Sondi / Sundi,440,1411,0.0
+state,TELANGANA (State),BC,BC-A,BC (A-D),49,Ganjikuti/ Ganjikutivaru,477,1393,0.0
+state,TELANGANA (State),ST,,ST,14,Konda Kapus,486,1338,0.0
+state,TELANGANA (State),SC,,SC,23,Godari,448,1271,0.0
+state,TELANGANA (State),ST,,ST,26,"Rona, Rena",433,1197,0.0
+state,TELANGANA (State),ST,,ST,19,Kulia,403,1171,0.0
+state,TELANGANA (State),SC,,SC,25,Holeya,381,1133,0.0
+state,TELANGANA (State),ST,,ST,25,Reddi Dhoras,368,1043,0.0
+state,TELANGANA (State),SC,,SC,16,Chandala,375,1003,0.0
+state,TELANGANA (State),SC,,SC,46,Matangi,300,935,0.0
+state,TELANGANA (State),ST,,ST,21,"Mukha Dhora, Nooka Dhora",275,870,0.0
+state,TELANGANA (State),SC,,SC,58,Yatala,305,847,0.0
+state,TELANGANA (State),ST,,ST,24,"Porja, Parangiperja",238,645,0.0
+state,TELANGANA (State),SC,,SC,49,Mundala,213,554,0.0
+state,TELANGANA (State),SC,,SC,52,"Panchama, Pariah",195,531,0.0
+state,TELANGANA (State),SC,,SC,51,Pamidi,183,516,0.0
+state,TELANGANA (State),SC,,SC,55,Samban,139,399,0.0
+state,TELANGANA (State),SC,,SC,56,Sapru,119,316,0.0

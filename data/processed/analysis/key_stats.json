@@ -1,0 +1,603 @@
+{
+  "n_named_castes": 243,
+  "gini_state_caste_sizes": 0.866,
+  "top1_share_pct": 10.3,
+  "top5_share_pct": 38.0,
+  "top10_share_pct": 58.7,
+  "top20_share_pct": 75.0,
+  "top50_share_pct": 88.7,
+  "castes_for_50pct_state": 8,
+  "castes_ge_1pct": 23,
+  "castes_lt_0_1pct": 170,
+  "avg_hh_state": 3.16,
+  "avg_hh_by_group": {
+    "SC": 3.18,
+    "ST": 3.31,
+    "BC (A-D)": 3.14,
+    "BC-E": 3.57,
+    "OC (other)": 2.88,
+    "OC - Muslims (other than BC-E)": 3.6
+  },
+  "hh_lowest_castes": [
+    [
+      "Kamma",
+      2.77
+    ],
+    [
+      "Velama",
+      2.82
+    ],
+    [
+      "Perika",
+      2.89
+    ]
+  ],
+  "hh_highest_castes": [
+    [
+      "Valmiki Boya",
+      3.58
+    ],
+    [
+      "Muslims",
+      3.6
+    ],
+    [
+      "Qureshi",
+      3.68
+    ]
+  ],
+  "hh_district_range": [
+    "Khammam",
+    2.83,
+    "Narayanpet",
+    3.91
+  ],
+  "geo_most_concentrated": [
+    [
+      "Koya",
+      1
+    ],
+    [
+      "Muslims",
+      2
+    ],
+    [
+      "Shaik",
+      3
+    ]
+  ],
+  "geo_most_dispersed": [
+    [
+      "Yadava",
+      10
+    ],
+    [
+      "Vadrangi",
+      10
+    ],
+    [
+      "Madiga",
+      11
+    ]
+  ],
+  "geo_max_lq": [
+    [
+      "Koya",
+      20.31,
+      "Bhadradri Kothagudem"
+    ],
+    [
+      "Sugalis",
+      4.98,
+      "Mahabubabad"
+    ],
+    [
+      "Kuruba or Kuruma",
+      4.95,
+      "Jogulamba Gadwal"
+    ],
+    [
+      "Agnikulakshatriya",
+      4.15,
+      "Mulugu"
+    ]
+  ],
+  "state_combined": {
+    "SC+ST": 27.8,
+    "BC (A-D and E)": 56.4,
+    "OC (all)": 15.8
+  },
+  "combined_range_SC+ST": [
+    "GHMC",
+    13.44,
+    "Bhadradri Kothagudem",
+    55.11
+  ],
+  "combined_range_BC (A-D and E)": [
+    "Bhadradri Kothagudem",
+    34.96,
+    "Jagitial",
+    71.13
+  ],
+  "combined_range_OC (all, incl. no-caste/other)": [
+    "Mahabubabad",
+    5.8,
+    "GHMC",
+    35.95
+  ],
+  "corr_most_negative": [
+    "ST",
+    "BC (A-D)",
+    -0.7
+  ],
+  "corr_most_positive": [
+    "BC-E",
+    "OC - Muslims (other than BC-E)",
+    0.79
+  ],
+  "corr_pairs": {
+    "ST | BC (A-D)": -0.7,
+    "SC | OC - Muslims (other than BC-E)": -0.59,
+    "BC (A-D) | OC - Muslims (other than BC-E)": -0.54,
+    "SC | BC-E": -0.45,
+    "SC | OC (other)": -0.36,
+    "SC | ST": -0.35,
+    "ST | OC (other)": -0.34,
+    "BC (A-D) | BC-E": -0.31,
+    "BC (A-D) | OC (other)": -0.3,
+    "ST | BC-E": -0.21,
+    "ST | OC - Muslims (other than BC-E)": 0.03,
+    "BC-E | OC (other)": 0.29,
+    "OC (other) | OC - Muslims (other than BC-E)": 0.4,
+    "SC | BC (A-D)": 0.53,
+    "BC-E | OC - Muslims (other than BC-E)": 0.79
+  },
+  "outliers": [
+    [
+      "GHMC",
+      "OC (other)",
+      3.41,
+      31.18
+    ],
+    [
+      "Medchal Malkajgiri",
+      "OC (other)",
+      3.26,
+      30.28
+    ],
+    [
+      "GHMC",
+      "OC - Muslims (other than BC-E)",
+      3.17,
+      4.77
+    ],
+    [
+      "GHMC",
+      "BC-E",
+      3.03,
+      19.09
+    ],
+    [
+      "Bhadradri Kothagudem",
+      "ST",
+      2.58,
+      40.36
+    ],
+    [
+      "Mahabubabad",
+      "ST",
+      2.55,
+      40.06
+    ],
+    [
+      "Nizamabad",
+      "BC-E",
+      2.4,
+      16.53
+    ],
+    [
+      "GHMC",
+      "SC",
+      -2.27,
+      10.78
+    ],
+    [
+      "Mancherial",
+      "SC",
+      2.22,
+      26.51
+    ],
+    [
+      "Adilabad",
+      "OC - Muslims (other than BC-E)",
+      2.13,
+      3.58
+    ]
+  ],
+  "region_top_castes": {
+    "Adilabad": [
+      [
+        "Gond",
+        9.8
+      ],
+      [
+        "Munnurukapu",
+        7.3
+      ],
+      [
+        "Shaik",
+        7.1
+      ]
+    ],
+    "Hyderabad": [
+      [
+        "Shaik",
+        16.9
+      ],
+      [
+        "Madiga",
+        5.0
+      ],
+      [
+        "Muslims",
+        4.8
+      ]
+    ],
+    "Karimnagar": [
+      [
+        "Madiga",
+        11.6
+      ],
+      [
+        "Padmasali",
+        8.4
+      ],
+      [
+        "Munnurukapu",
+        8.1
+      ]
+    ],
+    "Khammam": [
+      [
+        "Sugalis",
+        12.1
+      ],
+      [
+        "Koya",
+        11.2
+      ],
+      [
+        "Madiga",
+        10.8
+      ]
+    ],
+    "Mahabubnagar": [
+      [
+        "Madiga",
+        14.6
+      ],
+      [
+        "Mudiraj",
+        13.2
+      ],
+      [
+        "Yadava",
+        9.0
+      ]
+    ],
+    "Medak": [
+      [
+        "Mudiraj",
+        16.6
+      ],
+      [
+        "Madiga",
+        11.3
+      ],
+      [
+        "Shaik",
+        7.0
+      ]
+    ],
+    "Nalgonda": [
+      [
+        "Madiga",
+        13.9
+      ],
+      [
+        "Yadava",
+        11.7
+      ],
+      [
+        "Sugalis",
+        11.5
+      ]
+    ],
+    "Nizamabad": [
+      [
+        "Shaik",
+        12.2
+      ],
+      [
+        "Mudiraj",
+        8.2
+      ],
+      [
+        "Sugalis",
+        7.2
+      ]
+    ],
+    "Rangareddy": [
+      [
+        "Madiga",
+        11.2
+      ],
+      [
+        "Mudiraj",
+        9.2
+      ],
+      [
+        "Reddy",
+        7.6
+      ]
+    ],
+    "Warangal": [
+      [
+        "Madiga",
+        13.4
+      ],
+      [
+        "Sugalis",
+        13.3
+      ],
+      [
+        "Yadava",
+        7.2
+      ]
+    ]
+  },
+  "diversity_rank_corr_min": 0.5,
+  "pop_vs_effective_castes_spearman": 0.26,
+  "concentration_classes": {
+    "Diffuse": [
+      "Jagitial",
+      "Jayashanker Bhupalapally",
+      "Kamareddy",
+      "Mancherial",
+      "Medchal Malkajgiri",
+      "Nirmal",
+      "Peddapalli",
+      "Rajanna Sircilla",
+      "Rangareddy",
+      "Sangareddy",
+      "Warangal"
+    ],
+    "Moderate": [
+      "Karimnagar",
+      "Khammam",
+      "Kumarambheem Asifabad",
+      "Mahabubnagar",
+      "Nagarkurnool",
+      "Nalgonda",
+      "Nizamabad",
+      "Suryapet",
+      "Vikarabad",
+      "Wanaparthy",
+      "Yadadri"
+    ],
+    "Concentrated": [
+      "Adilabad",
+      "Bhadradri Kothagudem",
+      "GHMC",
+      "Hanumakonda",
+      "Jangaon",
+      "Jogulamba Gadwal",
+      "Mahabubabad",
+      "Medak",
+      "Mulugu",
+      "Narayanpet",
+      "Siddipet"
+    ]
+  },
+  "top1_class_cutoffs": [
+    13.4,
+    17.0
+  ],
+  "state_coverage_set": [
+    [
+      "Madiga",
+      10.3
+    ],
+    [
+      "Shaik",
+      7.9
+    ],
+    [
+      "Mudiraj",
+      7.4
+    ],
+    [
+      "Sugalis",
+      6.8
+    ],
+    [
+      "Yadava",
+      5.7
+    ],
+    [
+      "Reddy",
+      4.8
+    ],
+    [
+      "Goud",
+      4.6
+    ],
+    [
+      "Mala",
+      4.1
+    ]
+  ],
+  "coverage_groups_counts": {
+    "3": 1,
+    "4": 5,
+    "5": 8,
+    "6": 7,
+    "7": 9,
+    "8": 1,
+    "10": 1,
+    "13": 1
+  },
+  "coloc_most_negative": [
+    [
+      "Shaik",
+      "Goud",
+      -0.54
+    ],
+    [
+      "Shaik",
+      "Yadava",
+      -0.49
+    ],
+    [
+      "Reddy",
+      "Munnurukapu",
+      -0.38
+    ]
+  ],
+  "coloc_most_positive": [
+    [
+      "Padmasali",
+      "Rajaka",
+      0.62
+    ],
+    [
+      "Reddy",
+      "Goud",
+      0.63
+    ],
+    [
+      "Goud",
+      "Rajaka",
+      0.7
+    ]
+  ],
+  "robustness": [
+    {
+      "k": 3,
+      "silhouette": 0.412,
+      "mean_ARI_50_restarts": 0.83,
+      "min_ARI_50_restarts": 0.382,
+      "ARI_vs_ward": 1.0
+    },
+    {
+      "k": 4,
+      "silhouette": 0.404,
+      "mean_ARI_50_restarts": 0.86,
+      "min_ARI_50_restarts": 0.462,
+      "ARI_vs_ward": 0.848
+    },
+    {
+      "k": 5,
+      "silhouette": 0.341,
+      "mean_ARI_50_restarts": 0.664,
+      "min_ARI_50_restarts": 0.477,
+      "ARI_vs_ward": 0.909
+    },
+    {
+      "k": 6,
+      "silhouette": 0.34,
+      "mean_ARI_50_restarts": 0.717,
+      "min_ARI_50_restarts": 0.449,
+      "ARI_vs_ward": 0.942
+    }
+  ],
+  "boundary_districts": [
+    [
+      "Nagarkurnool",
+      -0.09
+    ],
+    [
+      "Mahabubnagar",
+      0.05
+    ],
+    [
+      "Nalgonda",
+      0.05
+    ],
+    [
+      "Nirmal",
+      0.1
+    ],
+    [
+      "Sangareddy",
+      0.12
+    ]
+  ],
+  "archetypes": [
+    {
+      "archetype": "BC-E-heavy",
+      "districts": 12,
+      "population": 19859611,
+      "pct_of_state": 55.9,
+      "top5_groups": "Shaik 10.7%; Madiga 9.4%; Sugalis 6.6%; Mudiraj 6.2%; Yadava 5.3%"
+    },
+    {
+      "archetype": "BC (A-D)-heavy",
+      "districts": 16,
+      "population": 12231280,
+      "pct_of_state": 34.4,
+      "top5_groups": "Madiga 12.8%; Mudiraj 10.8%; Yadava 6.6%; Goud 5.7%; Munnurukapu 5.4%"
+    },
+    {
+      "archetype": "ST-heavy",
+      "districts": 5,
+      "population": 3458040,
+      "pct_of_state": 9.7,
+      "top5_groups": "Sugalis 14.4%; Koya 11.0%; Gond 7.2%; Madiga 6.3%; Yadava 4.7%"
+    }
+  ],
+  "state_population": 35550759,
+  "state_households": 11236849,
+  "n_districts": 33,
+  "group_shares_pct": {
+    "SC": 17.42,
+    "ST": 10.43,
+    "BC (A-D)": 47.31,
+    "BC-E": 9.05,
+    "OC (other)": 14.04,
+    "OC - Muslims (other than BC-E)": 1.75
+  },
+  "n_records": 8093,
+  "no_caste_state_pct": 3.4,
+  "no_caste_district_top": [
+    [
+      "GHMC",
+      14.43
+    ],
+    [
+      "Rangareddy",
+      5.15
+    ],
+    [
+      "Medchal Malkajgiri",
+      2.82
+    ]
+  ],
+  "no_caste_district_bottom": [
+    [
+      "Jayashanker Bhupalapally",
+      0.13
+    ],
+    [
+      "Mulugu",
+      0.21
+    ],
+    [
+      "Suryapet",
+      0.22
+    ]
+  ],
+  "castes_total": 245,
+  "castes_exact_match": 244,
+  "unreconciled_state_only_population": 1828
+}
